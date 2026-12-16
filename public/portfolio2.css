@@ -13,10 +13,7 @@ body{
 }
 
 a{
-    text-decoration:none;
-    font-size:40px;
-    font-family:cursive;
-    color:gold;
+    text-decoration: none;
 }
 span{
     font-weight:bold;
@@ -25,4 +22,13 @@ span{
 .fa-arrow-right{
     font-size: 40px;
     
+}
+.card{
+    position:absolute;
+    left:3rem;
+    top:3rem;
+    border:2px solid black;
+    width: 28rem;
+    height:33rem;
+    border-radius: 5px;
 }
