@@ -29,6 +29,7 @@ span{
     top:3rem;
     border:2px solid black;
     width: 28rem;
-    height:33rem;
+    height:28rem;
     border-radius: 5px;
+    background-color:bisque;
 }
