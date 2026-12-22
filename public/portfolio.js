@@ -1,33 +1,25 @@
-const textEl = document.getElementById("sliderText");
-
-const words = ["Hi ! I'm a Software Engineer" ,"I'm a coder"];
+let span = document.getElementById("word");
+let words = [
+    "I want to beacome AI/ML Engineer 😇","Righteousness In Your Heart 💜", "Bravery in Your soul 🫵"
+];
 let wordIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
 
-function textSlider() {
-    let currentWord = words[wordIndex];
-
-    if (!isDeleting) {
-        textEl.textContent = currentWord.substring(0, charIndex + 1);
-        charIndex++;
-
-        if (charIndex === currentWord.length) {
-            isDeleting = true;
-            setTimeout(textSlider, 1000); // pause after typing
-            return;
-        }
-    } else {
-        textEl.textContent = currentWord.substring(0, charIndex - 1);
-        charIndex--;
-
-        if (charIndex === 0) {
-            isDeleting = false;
-            wordIndex = (wordIndex + 1) % words.length;
-        }
+function word_Slider(){
+    let letters = Array.from(words[wordIndex]);
+    charIndex += isDeleting ? -1 : 1;
+    span.textContent = letters.slice(0,charIndex).join("");
+    let delay = isDeleting ? 50 : 200;
+    if(!isDeleting && charIndex === letters.length){
+        isDeleting = true;
+        delay = 2000;
     }
-
-    setTimeout(textSlider, isDeleting ? 80 : 120);
+    else if(isDeleting && charIndex === 0){
+        isDeleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+        delay = 2000;
+    }
+    setTimeout(word_Slider,delay);
 }
-
-textSlider();
+ word_Slider();
