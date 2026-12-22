@@ -62,7 +62,6 @@ h2{
     position:relative;
     left:500px;
     top:2px;
-    color:#1491eb;
 }
 .H{
     position:relative;
@@ -106,7 +105,7 @@ p{
 }
 .heading{
     position:absolute;
-    top:700px;
+    top:900px;
     left:380px;
 }
 #word{
