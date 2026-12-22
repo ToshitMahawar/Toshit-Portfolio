@@ -1,6 +1,6 @@
 let span = document.getElementById("word");
 let words = [
-    "Hello I'm Toshit Mahawar 😃 ","I want to beacome Software Engineer 😇 ","I'm a Coder 💻 "
+    "Hello I'm Toshit Mahawar 😃 ","I want to become Software Engineer 😇 ","I'm a Coder 💻 "
 ];
 let wordIndex = 0;
 let charIndex = 0;
