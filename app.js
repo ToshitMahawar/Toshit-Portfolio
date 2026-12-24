@@ -14,7 +14,11 @@ app.get("/posts",(req,res)=>{
 });
 app.get("/project",(req,res)=>{
     res.render("project.ejs");
-})
+});
+
+app.get("/Blog",(req,res)=>{
+    res.render("blog.ejs");
+});
 
 app.listen(port ,()=>{
     console.log(`app is listening to the port ${port}`);
